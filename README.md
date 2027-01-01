@@ -83,6 +83,10 @@ const fraction = fractionAlong([46.0012, 7.0011], latlngs, cumulativeDistances(l
 const { sunset } = sunTimes(new Date(), 46.0, 7.0);
 ```
 
+From a checkout, run `node examples/gpx-times.mjs examples/sample.gpx` for
+ride, hike and trail run times. Try your own GPX track or route in place of
+the sample. The [example](examples/gpx-times.mjs) skips points without elevation.
+
 Each module can also be imported on its own: `trailphysics/rider-physics`,
 `trailphysics/foot-pace`, `trailphysics/elevation`, `trailphysics/geometry`,
 `trailphysics/earth` and `trailphysics/sun`.
